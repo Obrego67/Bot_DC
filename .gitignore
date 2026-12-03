@@ -23,4 +23,6 @@ out/
 .env.*
 !.env.example
 
-/resources
+/resources/*
+!/resources/refranes.txt
+!/resources/random_img/
