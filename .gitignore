@@ -26,3 +26,5 @@ out/
 /resources/*
 !/resources/refranes.txt
 !/resources/random_img/
+
+bot_start
