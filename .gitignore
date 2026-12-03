@@ -1,6 +1,6 @@
 
 # Compilación
-build/
+build-arch/
 out/
 
 # Visual Studio
